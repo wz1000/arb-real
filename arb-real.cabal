@@ -1,6 +1,8 @@
 cabal-version: 3.0
 name: arb-real
 version: 0.1.0.0
+license: MIT
+license-file: LICENSE
 synopsis: Computable reals and exact closed real expressions
 category: Math
 extra-source-files: README.md
